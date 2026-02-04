@@ -33,8 +33,12 @@ export interface PaginatedResponse<T> {
 export interface Disease {
     id: number;
     name: string;
-    symptoms: string;
-    transmission: string;
+    code: string;
+    description?: string;
+    symptoms?: string;
+    prevention?: string;
+    treatment?: string;
+    is_active?: boolean;
 }
 
 export interface StatData {
